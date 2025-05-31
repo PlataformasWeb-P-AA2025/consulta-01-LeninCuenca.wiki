@@ -82,6 +82,7 @@ Este documento describe el proceso para instalar MongoDB en Ubuntu, crear una ba
 -`Promedio de sets ganados por torneo en 2023` 
 
 ![](img/promedio.png)
+---
 ## Bibliografía
 
 
